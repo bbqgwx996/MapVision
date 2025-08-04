@@ -13,32 +13,18 @@
 
 ## 🚀 快速开始
 
-### 方法一：从GitHub克隆
-
+1. **克隆项目**
 ```bash
 # 克隆项目
 git clone https://github.com/your-username/MapVision.git
 cd MapVision
 
-# 安装依赖
-pip install -r requirements.txt
-
-# 配置API密钥
-cp env_example.txt .env
-# 编辑 .env 文件，填入你的API密钥
-
-# 运行应用
-python app.py
-```
-
-### 方法二：本地开发
-
-1. **安装依赖**
+2. **安装依赖**
 ```bash
 pip install -r requirements.txt
 ```
 
-2. **配置API密钥**
+3. **配置API密钥**
 编辑 `env_example.txt` 文件：
 ```
 GOOGLE_VISION_API_KEY=your_google_vision_api_key_here
@@ -50,7 +36,7 @@ GOOGLE_MAPS_API_KEY=your_google_maps_api_key_here
 cp env_example.txt .env
 ```
 
-3. **运行应用**
+4. **运行应用**
 ```bash
 python app.py
 ```
@@ -218,7 +204,7 @@ MapVision/
 │   └── index.html        # 前端界面
 ├── uploads/              # 上传文件临时目录
 └── example/
-    └── eiffelhero.jpg    # 示例图片
+    └── xxx.jpg    # 示例图片
 ```
 
 ## 🔧 配置选项
@@ -254,10 +240,6 @@ MapVision/
 ## 🤝 贡献
 
 欢迎提交Issue和Pull Request来改进这个项目！
-
-## 📄 许可证
-
-MIT License
 
 ## 📞 支持
 
